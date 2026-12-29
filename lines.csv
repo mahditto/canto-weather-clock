@@ -1,0 +1,197 @@
+﻿group,id,text,meaning
+time,time_intro,而家係,It is now
+time,hour_00,凌晨十二點,12 AM
+time,hour_01,凌晨一點,1 AM
+time,hour_02,凌晨兩點,2 AM
+time,hour_03,凌晨三點,3 AM
+time,hour_04,凌晨四點,4 AM
+time,hour_05,凌晨五點,5 AM
+time,hour_06,朝早六點,6 AM
+time,hour_07,朝早七點,7 AM
+time,hour_08,朝早八點,8 AM
+time,hour_09,朝早九點,9 AM
+time,hour_10,朝早十點,10 AM
+time,hour_11,朝早十一點,11 AM
+time,hour_12,中午十二點,12 PM
+time,hour_13,下晝一點,1 PM
+time,hour_14,下晝兩點,2 PM
+time,hour_15,下晝三點,3 PM
+time,hour_16,下晝四點,4 PM
+time,hour_17,下晝五點,5 PM
+time,hour_18,夜晚六點,6 PM
+time,hour_19,夜晚七點,7 PM
+time,hour_20,夜晚八點,8 PM
+time,hour_21,夜晚九點,9 PM
+time,hour_22,夜晚十點,10 PM
+time,hour_23,夜晚十一點,11 PM
+time,minute_01,零一分,1 minutes
+time,minute_02,零二分,2 minutes
+time,minute_03,零三分,3 minutes
+time,minute_04,零四分,4 minutes
+time,minute_05,零五分,5 minutes
+time,minute_06,零六分,6 minutes
+time,minute_07,零七分,7 minutes
+time,minute_08,零八分,8 minutes
+time,minute_09,零九分,9 minutes
+time,minute_10,十分,10 minutes
+time,minute_11,十一分,11 minutes
+time,minute_12,十二分,12 minutes
+time,minute_13,十三分,13 minutes
+time,minute_14,十四分,14 minutes
+time,minute_15,十五分,15 minutes
+time,minute_16,十六分,16 minutes
+time,minute_17,十七分,17 minutes
+time,minute_18,十八分,18 minutes
+time,minute_19,十九分,19 minutes
+time,minute_20,二十分,20 minutes
+time,minute_21,二十一分,21 minutes
+time,minute_22,二十二分,22 minutes
+time,minute_23,二十三分,23 minutes
+time,minute_24,二十四分,24 minutes
+time,minute_25,二十五分,25 minutes
+time,minute_26,二十六分,26 minutes
+time,minute_27,二十七分,27 minutes
+time,minute_28,二十八分,28 minutes
+time,minute_29,二十九分,29 minutes
+time,minute_30,三十分,30 minutes
+time,minute_31,三十一分,31 minutes
+time,minute_32,三十二分,32 minutes
+time,minute_33,三十三分,33 minutes
+time,minute_34,三十四分,34 minutes
+time,minute_35,三十五分,35 minutes
+time,minute_36,三十六分,36 minutes
+time,minute_37,三十七分,37 minutes
+time,minute_38,三十八分,38 minutes
+time,minute_39,三十九分,39 minutes
+time,minute_40,四十分,40 minutes
+time,minute_41,四十一分,41 minutes
+time,minute_42,四十二分,42 minutes
+time,minute_43,四十三分,43 minutes
+time,minute_44,四十四分,44 minutes
+time,minute_45,四十五分,45 minutes
+time,minute_46,四十六分,46 minutes
+time,minute_47,四十七分,47 minutes
+time,minute_48,四十八分,48 minutes
+time,minute_49,四十九分,49 minutes
+time,minute_50,五十分,50 minutes
+time,minute_51,五十一分,51 minutes
+time,minute_52,五十二分,52 minutes
+time,minute_53,五十三分,53 minutes
+time,minute_54,五十四分,54 minutes
+time,minute_55,五十五分,55 minutes
+time,minute_56,五十六分,56 minutes
+time,minute_57,五十七分,57 minutes
+time,minute_58,五十八分,58 minutes
+time,minute_59,五十九分,59 minutes
+temperature,temp_intro,而家室外氣溫係,The temperature outside is
+temperature,temp_minus_40,零下四十度,-40 C
+temperature,temp_minus_39,零下三十九度,-39 C
+temperature,temp_minus_38,零下三十八度,-38 C
+temperature,temp_minus_37,零下三十七度,-37 C
+temperature,temp_minus_36,零下三十六度,-36 C
+temperature,temp_minus_35,零下三十五度,-35 C
+temperature,temp_minus_34,零下三十四度,-34 C
+temperature,temp_minus_33,零下三十三度,-33 C
+temperature,temp_minus_32,零下三十二度,-32 C
+temperature,temp_minus_31,零下三十一度,-31 C
+temperature,temp_minus_30,零下三十度,-30 C
+temperature,temp_minus_29,零下二十九度,-29 C
+temperature,temp_minus_28,零下二十八度,-28 C
+temperature,temp_minus_27,零下二十七度,-27 C
+temperature,temp_minus_26,零下二十六度,-26 C
+temperature,temp_minus_25,零下二十五度,-25 C
+temperature,temp_minus_24,零下二十四度,-24 C
+temperature,temp_minus_23,零下二十三度,-23 C
+temperature,temp_minus_22,零下二十二度,-22 C
+temperature,temp_minus_21,零下二十一度,-21 C
+temperature,temp_minus_20,零下二十度,-20 C
+temperature,temp_minus_19,零下十九度,-19 C
+temperature,temp_minus_18,零下十八度,-18 C
+temperature,temp_minus_17,零下十七度,-17 C
+temperature,temp_minus_16,零下十六度,-16 C
+temperature,temp_minus_15,零下十五度,-15 C
+temperature,temp_minus_14,零下十四度,-14 C
+temperature,temp_minus_13,零下十三度,-13 C
+temperature,temp_minus_12,零下十二度,-12 C
+temperature,temp_minus_11,零下十一度,-11 C
+temperature,temp_minus_10,零下十度,-10 C
+temperature,temp_minus_09,零下九度,-9 C
+temperature,temp_minus_08,零下八度,-8 C
+temperature,temp_minus_07,零下七度,-7 C
+temperature,temp_minus_06,零下六度,-6 C
+temperature,temp_minus_05,零下五度,-5 C
+temperature,temp_minus_04,零下四度,-4 C
+temperature,temp_minus_03,零下三度,-3 C
+temperature,temp_minus_02,零下兩度,-2 C
+temperature,temp_minus_01,零下一度,-1 C
+temperature,temp_plus_00,零度,0 C
+temperature,temp_plus_01,一度,1 C
+temperature,temp_plus_02,兩度,2 C
+temperature,temp_plus_03,三度,3 C
+temperature,temp_plus_04,四度,4 C
+temperature,temp_plus_05,五度,5 C
+temperature,temp_plus_06,六度,6 C
+temperature,temp_plus_07,七度,7 C
+temperature,temp_plus_08,八度,8 C
+temperature,temp_plus_09,九度,9 C
+temperature,temp_plus_10,十度,10 C
+temperature,temp_plus_11,十一度,11 C
+temperature,temp_plus_12,十二度,12 C
+temperature,temp_plus_13,十三度,13 C
+temperature,temp_plus_14,十四度,14 C
+temperature,temp_plus_15,十五度,15 C
+temperature,temp_plus_16,十六度,16 C
+temperature,temp_plus_17,十七度,17 C
+temperature,temp_plus_18,十八度,18 C
+temperature,temp_plus_19,十九度,19 C
+temperature,temp_plus_20,二十度,20 C
+temperature,temp_plus_21,二十一度,21 C
+temperature,temp_plus_22,二十二度,22 C
+temperature,temp_plus_23,二十三度,23 C
+temperature,temp_plus_24,二十四度,24 C
+temperature,temp_plus_25,二十五度,25 C
+temperature,temp_plus_26,二十六度,26 C
+temperature,temp_plus_27,二十七度,27 C
+temperature,temp_plus_28,二十八度,28 C
+temperature,temp_plus_29,二十九度,29 C
+temperature,temp_plus_30,三十度,30 C
+temperature,temp_plus_31,三十一度,31 C
+temperature,temp_plus_32,三十二度,32 C
+temperature,temp_plus_33,三十三度,33 C
+temperature,temp_plus_34,三十四度,34 C
+temperature,temp_plus_35,三十五度,35 C
+temperature,temp_plus_36,三十六度,36 C
+temperature,temp_plus_37,三十七度,37 C
+temperature,temp_plus_38,三十八度,38 C
+temperature,temp_plus_39,三十九度,39 C
+temperature,temp_plus_40,四十度,40 C
+system,wait,Please wait.,(English)
+system,wifi_setup,"To set up Wi-Fi, scan the sticker with your phone.",(English)
+system,wifi_ok,Wi-Fi connected.,(English)
+system,wifi_fail,Can't connect to Wi-Fi.,(English)
+system,time_fail,The time isn't available yet. Please try again later.,(English)
+system,weather_fail,The weather isn't available right now. Please try again later.,(English)
+forecast,day_today,今日,Today
+forecast,day_tomorrow,聽日,Tomorrow
+forecast,day_after,後日,The day after tomorrow
+forecast,day_mon,星期一,Monday
+forecast,day_tue,星期二,Tuesday
+forecast,day_wed,星期三,Wednesday
+forecast,day_thu,星期四,Thursday
+forecast,day_fri,星期五,Friday
+forecast,day_sat,星期六,Saturday
+forecast,day_sun,星期日,Sunday
+forecast,sky_clear,天晴,Clear
+forecast,sky_rain,有雨,Rain
+forecast,sky_snow,有雪,Snow
+forecast,sky_dry,冇雨,No rain (cloudy but dry)
+forecast,chance_10,機會百分之十,10% chance
+forecast,chance_20,機會百分之二十,20% chance
+forecast,chance_30,機會百分之三十,30% chance
+forecast,chance_40,機會百分之四十,40% chance
+forecast,chance_50,機會百分之五十,50% chance
+forecast,chance_60,機會百分之六十,60% chance
+forecast,chance_70,機會百分之七十,70% chance
+forecast,chance_80,機會百分之八十,80% chance
+forecast,chance_90,機會百分之九十,90% chance
+forecast,chance_100,機會百分之一百,100% chance
